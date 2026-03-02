@@ -1,0 +1,12 @@
+[package]
+name = "ypbankcompare"
+version = "0.1.0"
+edition = "2021"
+description = "CLI to compare two YPBank record files"
+
+[[bin]]
+name = "ypbankcompare"
+path = "src/main.rs"
+
+[dependencies]
+ypbanklib = { path = "../ypbanklib" }

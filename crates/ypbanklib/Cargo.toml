@@ -1,0 +1,7 @@
+[package]
+name = "ypbanklib"
+version = "0.1.0"
+edition = "2021"
+description = "Library for parsing/serializing YPBank formats (CSV, Text, Bin)"
+
+[dependencies]

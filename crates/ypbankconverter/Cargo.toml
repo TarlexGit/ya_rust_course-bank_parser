@@ -1,0 +1,12 @@
+[package]
+name = "ypbankconverter"
+version = "0.1.0"
+edition = "2021"
+description = "CLI to convert between YPBank formats (stdout)"
+
+[[bin]]
+name = "ypbankconverter"
+path = "src/main.rs"
+
+[dependencies]
+ypbanklib = { path = "../ypbanklib" }
